@@ -1,0 +1,309 @@
+{
+  "marca": {
+    "nombre": "Elixir Decants",
+    "lema": "Un frasco, un mundo por fragancia",
+    "instagram": "elixir_decants.cl",
+    "ubicacion": "Puente Alto, Santiago, Chile",
+    "envios": "Envíos a todo Chile",
+    "frases": [
+      "Tu confianza es nuestra prioridad",
+      "Prueba, descubre y encuentra tu favorito",
+      "Tus fragancias favoritas en versión decant",
+      "Ideal para regalar",
+      "Calidad y duración",
+      "Lleva tu esencia siempre"
+    ],
+    "regla_textos": "No afirmar ni negar que los perfumes sean originales u oficiales. Sin logos de las casas."
+  },
+  "productos": [
+    {
+      "id": "asad-bourbon",
+      "nombre": "Asad Bourbon",
+      "casa": "Lattafa",
+      "categoria": "hombre",
+      "perfil": "Especiado, dulce, ambarado",
+      "notas": {
+        "salida": [
+          "Lavanda",
+          "Ciruela mirabel",
+          "Pimienta rosa"
+        ],
+        "corazon": [
+          "Cacao",
+          "Nuez moscada",
+          "Davana"
+        ],
+        "fondo": [
+          "Vainilla bourbon",
+          "Ámbar",
+          "Vetiver"
+        ]
+      },
+      "ocasion": [
+        "Ocasiones especiales",
+        "Tardes y noches frescas"
+      ],
+      "precios": {
+        "5ml": 5000,
+        "10ml": 8000
+      },
+      "descripcion": "Abre con lavanda y una ciruela jugosa que pica con pimienta rosa. Después aparecen el cacao y la nuez moscada, y todo se asienta en una vainilla con aire de bourbon, ámbar y un toque seco de vetiver.",
+      "fuente_notas": [
+        "scento.com/perfumes/asad-bourbon-lattafa",
+        "arabicparfums.com/en/products/asad-bourbon-lattafa-100ml"
+      ]
+    },
+    {
+      "id": "khamrah-qahwa",
+      "nombre": "Khamrah Qahwa",
+      "casa": "Lattafa",
+      "categoria": "hombre",
+      "perfil": "Café, especiado, gourmand",
+      "notas": {
+        "salida": [
+          "Canela",
+          "Cardamomo",
+          "Jengibre"
+        ],
+        "corazon": [
+          "Praliné",
+          "Frutas confitadas",
+          "Flores blancas"
+        ],
+        "fondo": [
+          "Café",
+          "Vainilla",
+          "Haba tonka",
+          "Benjuí",
+          "Almizcle"
+        ]
+      },
+      "ocasion": [
+        "Noche",
+        "Citas",
+        "Salir",
+        "Días fríos"
+      ],
+      "precios": {
+        "5ml": 5000,
+        "10ml": 8000
+      },
+      "descripcion": "Especias tibias de canela, cardamomo y jengibre, como un café árabe recién servido. Luego llegan el praliné y las frutas confitadas, y al final queda el café envuelto en vainilla, tonka y benjuí.",
+      "fuente_notas": [
+        "scento.com/perfumes/khamrah-qahwa-lattafa",
+        "perfume.com/lattafa/lattafa-khamrah-qahwa/men-cologne"
+      ]
+    },
+    {
+      "id": "odyssey-aqua",
+      "nombre": "Odyssey Aqua",
+      "casa": "Armaf",
+      "categoria": "hombre",
+      "perfil": "Fresco, cítrico, aromático",
+      "notas": {
+        "salida": [
+          "Artemisa",
+          "Naranja",
+          "Pomelo"
+        ],
+        "corazon": [
+          "Menta",
+          "Lavanda"
+        ],
+        "fondo": [
+          "Ambroxan",
+          "Ciprés",
+          "Pachulí"
+        ]
+      },
+      "ocasion": [
+        "Días cálidos",
+        "Día a día"
+      ],
+      "precios": {
+        "5ml": 5000,
+        "10ml": 8000
+      },
+      "descripcion": "Un golpe de naranja y pomelo con el verde amargo de la artemisa. La menta y la lavanda lo mantienen fresco, y el ambroxan con ciprés le da una estela limpia, como piel después del mar.",
+      "fuente_notas": [
+        "parfumo.com/Perfumes/Armaf/odyssey-aqua",
+        "scento.com/perfume-database/perfumes/armaf-odyssey-aqua"
+      ]
+    },
+    {
+      "id": "one-million-elixir",
+      "nombre": "One Million Elixir",
+      "casa": "Rabanne",
+      "categoria": "hombre",
+      "etiqueta": "De diseñador",
+      "perfil": "Dulce, frutal, ambarado",
+      "notas": {
+        "salida": [
+          "Manzana",
+          "Davana"
+        ],
+        "corazon": [
+          "Haba tonka",
+          "Rosa turca",
+          "Osmanto"
+        ],
+        "fondo": [
+          "Vainilla",
+          "Cedro",
+          "Pachulí"
+        ]
+      },
+      "ocasion": [
+        "Noche",
+        "Salir",
+        "Días fríos"
+      ],
+      "precios": {
+        "5ml": 6000,
+        "10ml": 9000
+      },
+      "fuente_notas": [
+        "parfumo.com/Perfumes/Rabanne/1-million-elixir",
+        "ulta.com/p/1-million-elixir-pimprod2031405"
+      ],
+      "notas_estado": "Notas de Parfumo. Ulta ordena distinto la pirámide (mismas notas). Falta que el amigo confirme que es este perfume.",
+      "descripcion": "Manzana roja y davana, un dulzor casi licoroso desde el primer momento. En el centro, rosa y osmanto suavizados por la tonka, y un fondo de vainilla, cedro y pachulí que dura y se hace notar."
+    },
+    {
+      "id": "liquid-brun",
+      "nombre": "Liquid Brun",
+      "casa": "French Avenue",
+      "categoria": "hombre",
+      "perfil": "Dulce, cremoso, especiado",
+      "notas": {
+        "salida": [
+          "Azahar",
+          "Cardamomo",
+          "Bergamota",
+          "Canela"
+        ],
+        "corazon": [
+          "Vainilla bourbon",
+          "Elemí"
+        ],
+        "fondo": [
+          "Praliné",
+          "Ambroxan",
+          "Madera de guayaco",
+          "Almizcle"
+        ]
+      },
+      "ocasion": [
+        "Noche",
+        "Citas",
+        "Días fríos"
+      ],
+      "precios": {
+        "5ml": 5000,
+        "10ml": 8000
+      },
+      "fuente_notas": [
+        "parfumo.com/Perfumes/french-avenue/liquid-brun"
+      ],
+      "notas_estado": "Notas de Parfumo. Falta que el amigo confirme que es este perfume.",
+      "descripcion": "Azahar y bergamota con un pellizco de cardamomo y canela. Al rato se vuelve cremoso con vainilla bourbon y resina de elemí, y termina en praliné, madera de guayaco y almizcle, como un postre de chocolatería."
+    },
+    {
+      "id": "yara-elixir",
+      "nombre": "Yara Elixir",
+      "casa": "Lattafa",
+      "categoria": "mujer",
+      "perfil": "Dulce, frutal, envolvente",
+      "notas": {
+        "salida": [
+          "Fresa (s'mores)",
+          "Grosella negra"
+        ],
+        "corazon": [
+          "Jazmín",
+          "Azahar"
+        ],
+        "fondo": [
+          "Vainilla",
+          "Caramelo",
+          "Ámbar",
+          "Almizcle"
+        ]
+      },
+      "ocasion": [
+        "Citas",
+        "Salidas",
+        "Ocasiones especiales"
+      ],
+      "precios": {
+        "5ml": 5000,
+        "10ml": 8000
+      },
+      "fuente_notas": [
+        "lattafa-usa.com/products/yara-elixir"
+      ],
+      "notas_estado": "Notas oficiales de Lattafa. Erick eligió mostrar las notas reales (2026-12-08).",
+      "descripcion": "Fresa tostada como un s'more y grosella negra para empezar con juego. Jazmín y azahar le dan un centro floral, y la vainilla con caramelo, ámbar y almizcle la deja cálida y cremosa sobre la piel."
+    }
+  ],
+  "promociones": [
+    {
+      "id": "5ml-2x",
+      "titulo": "2 decants de 5 ml",
+      "precio": 9000,
+      "condiciones": "Puedes elegir las fragancias, incluido One Million Elixir",
+      "vigencia": "Vigentes hasta nuevo aviso",
+      "incluye": [
+        "asad-bourbon",
+        "khamrah-qahwa",
+        "odyssey-aqua",
+        "one-million-elixir",
+        "liquid-brun",
+        "yara-elixir"
+      ]
+    },
+    {
+      "id": "5ml-3x",
+      "titulo": "3 decants de 5 ml",
+      "precio": 13000,
+      "condiciones": "Puedes elegir las fragancias, incluido One Million Elixir",
+      "vigencia": "Vigentes hasta nuevo aviso",
+      "incluye": [
+        "asad-bourbon",
+        "khamrah-qahwa",
+        "odyssey-aqua",
+        "one-million-elixir",
+        "liquid-brun",
+        "yara-elixir"
+      ]
+    },
+    {
+      "id": "10ml-2x",
+      "titulo": "2 decants de 10 ml",
+      "precio": 15000,
+      "condiciones": "Todos los decants que valen $8.000",
+      "vigencia": "Vigentes hasta nuevo aviso",
+      "incluye": [
+        "asad-bourbon",
+        "khamrah-qahwa",
+        "odyssey-aqua",
+        "liquid-brun",
+        "yara-elixir"
+      ],
+      "nota": "El catálogo de 10 ml muestra solo los 4 de hombre, pero dice 'todos los decants que valen $8.000': Yara Elixir también vale $8.000, así que queda incluido."
+    },
+    {
+      "id": "10ml-2x-one-million",
+      "titulo": "2 decants de 10 ml de One Million Elixir",
+      "precio": 17000,
+      "condiciones": "Solo One Million Elixir",
+      "vigencia": "Vigentes hasta nuevo aviso",
+      "incluye": [
+        "one-million-elixir"
+      ]
+    }
+  ],
+  "fuente": "Imágenes del catálogo y posts de Instagram de elixir_decants.cl, 2026-12-07",
+  "precios_info": "Precios en pesos chilenos, IVA incluido",
+  "actualizado": "2026-12-08"
+}
